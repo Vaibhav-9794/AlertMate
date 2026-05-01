@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/mainScroll"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#050B18"
+    android:fillViewport="true">
+
+    <!-- ✅ ScrollView Must Have Only ONE Child -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="20dp"
+        android:orientation="vertical">
+
+
+        <!-- ✅ APP HEADER -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="AlertMate 🚨"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Your AI Emergency Safety Partner"
+            android:textSize="14sp"
+            android:textColor="#AAAAAA"
+            android:layout_marginBottom="18dp"/>
+
+
+        <!-- ✅ STATUS CARD -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#111C33"
+            android:padding="18dp"
+            android:orientation="vertical"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Emergency Status"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:textSize="15sp"/>
+
+            <!-- ✅ Java Uses This -->
+            <TextView
+                android:id="@+id/tvStatus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Safe ✅"
+                android:textColor="#00FF99"
+                android:textSize="16sp"
+                android:layout_marginTop="6dp"/>
+
+            <!-- ✅ Java Uses This -->
+            <Button
+                android:id="@+id/btnStopSOS"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:text="🛑 Stop SOS"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#444444"
+                android:layout_marginTop="12dp"
+                android:visibility="gone"/>
+
+        </LinearLayout>
+
+
+        <!-- ✅ SOS BUTTON -->
+        <Button
+            android:id="@+id/btnSOS"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:text="🚨 SEND SOS"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#E11D1D"
+            android:layout_marginBottom="14dp"/>
+
+
+        <!-- ✅ VOICE SOS BUTTON -->
+        <Button
+            android:id="@+id/btnVoiceSOS"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="🎤 Voice SOS"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#1E60FF"
+            android:layout_marginBottom="18dp"/>
+
+
+        <!-- ✅ CONTACTS CARD -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#111C33"
+            android:padding="18dp"
+            android:orientation="vertical"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Emergency Contacts"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:textSize="15sp"/>
+
+            <Button
+                android:id="@+id/btnContacts"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:text="Manage Contacts ➜"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#2563EB"
+                android:layout_marginTop="10dp"/>
+
+        </LinearLayout>
+
+
+        <!-- ✅ LOGOUT BUTTON -->
+        <Button
+            android:id="@+id/btnLogout"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="Logout"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#374151"
+            android:layout_marginBottom="20dp"/>
+
+
+        <!-- ✅ INDIA EMERGENCY NUMBERS PANEL -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📞 Emergency Helpline Numbers (India)"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="15sp"
+            android:layout_marginBottom="12dp"/>
+
+
+        <!-- ✅ NUMBERS LIST -->
+        <!-- ✅ Emergency Helpline Numbers Premium Card -->
+        <!-- ✅ Premium Emergency Helpline Card -->
+        <LinearLayout
+            android:id="@+id/helplineCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="20dp"
+            android:padding="20dp"
+            android:orientation="vertical"
+            android:background="@drawable/bg_helpline_card">
+
+            <!-- ✅ Card Heading -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="📞 Emergency Helpline Numbers"
+                android:textColor="#FFFFFF"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="18dp"/>
+
+
+            <!-- ✅ Police -->
+            <LinearLayout style="@style/HelplineRow">
+
+                <TextView
+                    android:text="🚓 Police"
+                    style="@style/HelplineLabel"/>
+
+                <TextView
+                    android:text="100"
+                    style="@style/HelplineNumber"/>
+            </LinearLayout>
+
+
+            <!-- ✅ Ambulance -->
+            <LinearLayout style="@style/HelplineRow">
+
+                <TextView
+                    android:text="🚑 Ambulance"
+                    style="@style/HelplineLabel"/>
+
+                <TextView
+                    android:text="102"
+                    style="@style/HelplineNumber"/>
+            </LinearLayout>
+
+
+            <!-- ✅ Fire -->
+            <LinearLayout style="@style/HelplineRow">
+
+                <TextView
+                    android:text="🔥 Fire Brigade"
+                    style="@style/HelplineLabel"/>
+
+                <TextView
+                    android:text="101"
+                    style="@style/HelplineNumber"/>
+            </LinearLayout>
+
+
+            <!-- ✅ Women -->
+            <LinearLayout style="@style/HelplineRow">
+
+                <TextView
+                    android:text="👩 Women Helpline"
+                    style="@style/HelplineLabel"/>
+
+                <TextView
+                    android:text="1091"
+                    style="@style/HelplineNumber"/>
+            </LinearLayout>
+
+
+            <!-- ✅ Child -->
+            <LinearLayout style="@style/HelplineRow">
+
+                <TextView
+                    android:text="🧒 Child Helpline"
+                    style="@style/HelplineLabel"/>
+
+                <TextView
+                    android:text="1098"
+                    style="@style/HelplineNumber"/>
+            </LinearLayout>
+
+
+            <!-- ✅ Cyber -->
+            <LinearLayout style="@style/HelplineRow">
+
+                <TextView
+                    android:text="💻 Cyber Crime"
+                    style="@style/HelplineLabel"/>
+
+                <TextView
+                    android:text="1930"
+                    style="@style/HelplineNumber"/>
+            </LinearLayout>
+
+
+            <!-- ✅ National Emergency -->
+            <LinearLayout style="@style/HelplineRow">
+
+                <TextView
+                    android:text="🌍 National Emergency"
+                    style="@style/HelplineLabel"/>
+
+                <TextView
+                    android:text="112"
+                    style="@style/HelplineNumber"/>
+            </LinearLayout>
+
+        </LinearLayout>
+
+
+
+
+        <!-- ✅ FOOTER -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Stay Safe • Stay Alert 💙"
+            android:textColor="#555555"
+            android:textAlignment="center"
+            android:layout_marginTop="25dp"
+            android:textSize="13sp"/>
+
+    </LinearLayout>
+
+</ScrollView>

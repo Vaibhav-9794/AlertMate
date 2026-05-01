@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "184504767023",
+    "project_id": "alertmate-823af",
+    "storage_bucket": "alertmate-823af.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:184504767023:android:17a552573c67338759acda",
+        "android_client_info": {
+          "package_name": "com.alertmate.safety"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAdRdaJy2Upr6oRIHHoK14vce-XTHIpQIc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

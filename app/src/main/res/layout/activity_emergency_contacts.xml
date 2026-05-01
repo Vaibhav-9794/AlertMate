@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#050B1E"
+    android:padding="20dp">
+
+    <!-- ✅ Only ONE direct child inside ScrollView -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- ✅ Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Emergency Contacts"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF" />
+
+        <!-- ✅ Subtitle -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Add Primary + Secondary Guardians"
+            android:textSize="14sp"
+            android:textColor="#AAAAAA"
+            android:layout_marginBottom="25dp" />
+
+        <!-- ✅ Main Premium Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:background="@drawable/bg_glass_card">
+
+            <!-- ✅ Primary -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Primary Contact (Call + WhatsApp + SMS)"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/etPrimary"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:layout_marginTop="10dp"
+                android:hint="Enter Primary Number"
+                android:inputType="phone"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#777"
+                android:padding="15dp"
+                android:background="@drawable/bg_edit_text" />
+
+            <!-- ✅ Secondary -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Secondary Contact (WhatsApp + SMS)"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:layout_marginTop="20dp" />
+
+            <EditText
+                android:id="@+id/etSecondary"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:layout_marginTop="10dp"
+                android:hint="Enter Secondary Number"
+                android:inputType="phone"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#777"
+                android:padding="15dp"
+                android:background="@drawable/bg_edit_text" />
+
+            <!-- ✅ Save Button -->
+            <Button
+                android:id="@+id/btnSaveContacts"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:layout_marginTop="25dp"
+                android:text="✅ Save Contacts"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:background="@drawable/bg_green_button" />
+        </LinearLayout>
+
+        <!-- ✅ Bottom Premium Section -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🛡 Guardians will be alerted instantly during SOS"
+            android:textColor="#777"
+            android:textSize="13sp"
+            android:layout_gravity="center"
+            android:layout_marginTop="30dp" />
+
+    </LinearLayout>
+
+</ScrollView>
